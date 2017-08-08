@@ -7,4 +7,4 @@ Welcome to the tankVSAliens wiki!
 `http-server -p 9666`
 
 ### To play:
-Open this [link](http://localhost:9666/dist/) in the browser .
+Open this [link](http://localhost:9666) in the browser .
